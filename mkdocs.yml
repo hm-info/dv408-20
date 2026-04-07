@@ -1,0 +1,31 @@
+site_name: DV408-20 Manual
+site_description: DV408-20 Automatic Reinforcement Profile Screwing Machine — MSC_V2X
+site_url: https://hm-info.github.io/dv408-20/
+
+theme:
+  name: material
+  language: tr
+  features:
+    - navigation.tabs
+    - navigation.top
+    - search.highlight
+  palette:
+    - scheme: default
+      primary: blue-grey
+      accent: blue-grey
+
+nav:
+  - Ana Sayfa / Home: index.md
+  - 🇹🇷 Türkçe:
+    - Çalışma Sayfası: tr/work-page.md
+    - Barkod Ayar Dosyası: tr/scanner-settings.md
+    - Revolver Parametre Ayarları: tr/revolver-settings.md
+  - 🇬🇧 English:
+    - Work Page: en/work-page.md
+    - Barcode Settings File: en/scanner-settings.md
+    - Revolver Parameter Settings: en/revolver-settings.md
+
+use_directory_urls: false
+
+plugins:
+  - search
